@@ -208,5 +208,65 @@ window.PRODUCTS = [
     "featured": false,
     "image_url": "/images/dr-martens-1460.jpg",
     "description": "Dr. Martens 1460 classic 8-eye boots with air-cushioned sole and durable leather upper."
+  },
+  {
+    "name": "White Court Sneakers",
+    "category": "Footwear",
+    "price": 210.0,
+    "sale_price": null,
+    "stock": 0,
+    "featured": true,
+    "image_url": "/images/white-court-sneakers.jpg",
+    "description": "Classic white low-top sneakers with a clean, versatile look."
+  },
+  {
+    "name": "Black Knit Trainers",
+    "category": "Footwear",
+    "price": 195.0,
+    "sale_price": null,
+    "stock": 0,
+    "featured": true,
+    "image_url": "/images/black-knit-trainers.jpg",
+    "description": "Black knit trainers with a contrasting light-colored sole."
+  },
+  {
+    "name": "Tan Strappy Sandals",
+    "category": "Footwear",
+    "price": 110.0,
+    "sale_price": null,
+    "stock": 0,
+    "featured": false,
+    "image_url": "/images/tan-leather-sandals.jpg",
+    "description": "Tan flat sandals with a strappy style for casual outfits."
+  },
+  {
+    "name": "Brown Lace-Up Boots",
+    "category": "Footwear",
+    "price": 245.0,
+    "sale_price": null,
+    "stock": 0,
+    "featured": false,
+    "image_url": "/images/brown-lace-up-boots.jpg",
+    "description": "Brown ankle boots with a lace-up design."
+  },
+  {
+    "name": "Beige Ballet Flats",
+    "category": "Footwear",
+    "price": 120.0,
+    "sale_price": null,
+    "stock": 0,
+    "featured": false,
+    "image_url": "/images/beige-ballet-flats.jpg",
+    "description": "Beige ballet flats with a classic, understated shape."
+  },
+  {
+    "name": "Navy Slip-On Sneakers",
+    "category": "Footwear",
+    "price": 135.0,
+    "sale_price": null,
+    "stock": 0,
+    "featured": false,
+    "image_url": "/images/navy-slip-on-sneakers.jpg",
+    "description": "Navy canvas slip-on sneakers with a contrasting sole."
   }
 ];

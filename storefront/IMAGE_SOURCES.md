@@ -25,3 +25,9 @@ These are illustrative third-party product photographs, not verified photos of t
 | Asics Gel-Kayano | https://www.roadrunnersports.com/product/48364/mens-asics-gelkayano-32 |
 | Timberland 6-Inch Boots | https://www.runnwalk.com/products/timberland-mens-6-inch-premium-waterproof-boots-tb010061 |
 | Dr. Martens 1460 | https://www.journeys.com/product/womens-dr-martens-1460-8-eye-boot-black-569354 |
+| White Court Sneakers | https://www.everlane.com/products/womens-court-sneaker-white |
+| Black Knit Trainers | https://www.rudis.com/products/rudis-journey-knit-adult-training-shoes-midnight-white |
+| Tan Strappy Sandals | https://www.ebay.com/itm/361740968139 |
+| Brown Lace-Up Boots | https://www.newlook.com/uk/womens/footwear/boots/brown-lace-up-ankle-boots/p/928266324 |
+| Beige Ballet Flats | https://us.ballerette.com/products/beige-leather-ballet-flats-with-heel-aventino-007-008-050 |
+| Navy Slip-On Sneakers | https://inquestyle.com/products/uniquely-you-womens-sneakers-slip-on-canvas-shoes-navy-blue |
